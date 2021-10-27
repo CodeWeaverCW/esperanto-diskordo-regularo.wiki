@@ -1,1 +1,0 @@
-Bonvenon! Jen la regularo de l' Esperanto-Diskordservilo, tradukita al multaj lingvoj.
